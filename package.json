@@ -1,0 +1,21 @@
+{
+  "name": "sit-website",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "setup": "node setup.mjs && node import.mjs",
+    "import-content": "node import.mjs"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "cheerio": "^1.2.0",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "type": "module"
+}

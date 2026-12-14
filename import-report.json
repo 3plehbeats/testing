@@ -1,0 +1,149 @@
+{
+  "saved": [
+    "faq",
+    "support",
+    "team",
+    "bootcamp",
+    "curriculum",
+    "industries",
+    "site",
+    "services",
+    "about",
+    "values",
+    "work",
+    "process",
+    "testimonials",
+    "insights",
+    "pricing",
+    "shop"
+  ],
+  "skipped": [],
+  "report": [
+    {
+      "url": "/",
+      "status": "parsed"
+    },
+    {
+      "url": "/our-team/",
+      "status": "parsed"
+    },
+    {
+      "url": "/bootcamp/",
+      "status": "parsed"
+    },
+    {
+      "url": "/industrie/",
+      "status": "parsed"
+    },
+    {
+      "url": "/faq/",
+      "review": "Repeated answers on source FAQ",
+      "status": "parsed"
+    },
+    {
+      "url": "/shop/",
+      "status": "parsed"
+    },
+    {
+      "url": "/contact-us/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/artificial-intelligence/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/chatbot-automation/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/it-consulting/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/cybersecurity/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/data-analytics/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/cloud-solutions/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/mobile-app-development/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/software-development/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/ui-ux-design/",
+      "status": "parsed"
+    },
+    {
+      "url": "/service/cybersercurity-keeps/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/portfolio/real-time-threat-detection/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/portfolio/mobile-application/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/portfolio/cloud-os-upgrade-seamlessly/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/portfolio/creative-team-in-strategy-session/",
+      "status": "fallback",
+      "error": "fetch failed"
+    },
+    {
+      "url": "/portfolio/branding-product-design-2/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/portfolio/smart-campaign-performance-analytics/",
+      "review": "Placeholder text in source",
+      "status": "parsed"
+    },
+    {
+      "url": "/harnessing-cloud-solutions-to-drive-innovation/",
+      "status": "parsed"
+    },
+    {
+      "url": "/cloud-vs-on-premise-which-is-right-for-your-business/",
+      "status": "parsed"
+    },
+    {
+      "url": "/the-ultimate-guide-to-cybersecurity-for-small-businesses/",
+      "status": "fallback",
+      "error": "fetch failed"
+    },
+    {
+      "url": "/empowering-digital-transformation-with-cloud-solutions/",
+      "status": "parsed"
+    },
+    {
+      "url": "/optimizing-business-operations-with-cloud-computing/",
+      "status": "parsed"
+    },
+    {
+      "url": "/adopting-cloud-strategies-for-scalable-growth/",
+      "status": "parsed"
+    }
+  ]
+}
